@@ -1,0 +1,21 @@
+```json
+{
+  "expo": {
+    "name": "Ello BT",
+    "slug": "ello-bt",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo-ello.png",
+    "userInterfaceStyle": "light",
+    "scheme": "ello-bt",
+    "newArchEnabled": true,
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite"
+    ]
+  }
+}
+```
